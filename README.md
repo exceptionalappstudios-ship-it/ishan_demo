@@ -9,7 +9,7 @@ js/data.js        ALL content: videos, shorts, releases, links, stats
 js/app.js         rendering, mood filter, player, share
 assets/           photos, cover art, favicon, og image
 _headers          security headers (Netlify / Cloudflare Pages)
-BRAND_SPEC.md     brand identity + design specification
+SPEC.md           complete brand, design & build specification (start here)
 ```
 
 Preview locally: `python3 -m http.server 8000` in this folder, then open http://localhost:8000.
