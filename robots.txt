@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://exceptionalappstudios-ship-it.github.io/ishan_demo/sitemap.xml
